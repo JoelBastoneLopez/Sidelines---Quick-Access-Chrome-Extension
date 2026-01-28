@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Sidelines - Barra Lateral de Iconos",
+  "version": "1.0",
+  "description": "Una barra lateral retráctil para acceder rápidamente a tus sitios favoritos mediante iconos.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Sidelines"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "styles.css"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
