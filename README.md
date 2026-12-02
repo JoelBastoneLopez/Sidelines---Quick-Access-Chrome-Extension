@@ -1,44 +1,44 @@
 # 🚀 Sidelines - Chrome Extension
 
-**Sidelines** es una extensión de Chrome (Manifest V3) minimalista que añade una barra lateral retráctil en el borde derecho para acceder rápidamente a tus sitios favoritos mediante iconos (favicons), además de un popup desde el icono de la barra de herramientas.
+**Sidelines** is a minimalist Chrome extension (Manifest V3) that adds a collapsible sidebar on the right edge of your browser for quick access to your favorite websites via icons (favicons), along with a toolbar popup accessible from the extension icon.
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Version](https://img.shields.io/badge/version-1.2.0-blue)
 
-## ✨ Características
+## ✨ Features
 
-- 🧩 **Diseño Glassmorphism**: Interfaz oscura translúcida con desenfoque y acento esmeralda.
-- 🌍 **Multi-idioma Automático (`chrome.i18n`)**: Se adapta automáticamente al idioma de tu navegador (`en`, `es`, `pt`, `fr`, `de`, `it`).
-- 🤏 **Solapa Discreta y Visible**: Pestaña lateral con indicador visual en el borde derecho de cualquier web.
-- 🪟 **Popup en la Barra de Chrome**: Abre o cierra la barra lateral, guarda la pestaña actual o abre tus accesos directamente desde el icono de la extensión (útil incluso en páginas internas `chrome://` o Nueva Pestaña).
-- ⚡ **Inyección Automática**: Al instalar o recargar la extensión, el service worker inyecta la barra automáticamente en las pestañas web que ya tengas abiertas.
-- 🔄 **Sincronización en Tiempo Real**: Añade, reordena o elimina un marcador en una pestaña y se reflejará instantáneamente en todas las demás y en el popup.
-- 🖼️ **Favicons Nativos MV3**: Usa la API `_favicon/` de Chrome con icono SVG de respaldo para resistir políticas CSP estrictas y funcionar sin depender de servicios externos.
-- 🖱️ **Drag & Drop Seguro**: Reorganiza tus iconos arrastrándolos sin riesgo de interferencias con texto o enlaces externos.
-- 🛡️ **Aislamiento Total**: Encapsulado dentro de un Shadow DOM (`all: initial` + `adoptedStyleSheets`) sin inyección global de CSS sobre las páginas visitadas.
+- 🧩 **Glassmorphism Design**: Translucent dark UI with backdrop blur and an emerald accent.
+- 🌍 **Automatic Multi-Language (`chrome.i18n`)**: Automatically adapts to your browser language (`en`, `es`, `pt`, `fr`, `de`, `it`).
+- 🤏 **Subtle, Visible Handle**: A discreet side tab with a clear grip indicator on the right edge of any webpage.
+- 🪟 **Toolbar Popup**: Open or hide the sidebar, save the current tab, or launch your shortcuts directly from the Chrome toolbar icon (works even on internal `chrome://` pages or the New Tab page).
+- ⚡ **Automatic Injection**: On install or reload, the background service worker automatically injects the sidebar into your already-open web tabs.
+- 🔄 **Real-Time Sync**: Add, reorder, or remove a shortcut in one tab and see it update instantly across all open tabs and the popup.
+- 🖼️ **Native MV3 Favicons**: Fetches Chrome's `_favicon/` API via the background service worker with an inline SVG fallback so icons work reliably under strict CSP policies without relying on external services.
+- 🖱️ **Safe Drag & Drop**: Reorder your shortcuts by dragging them without accidental interference from external page text or links.
+- 🛡️ **Full Style Isolation**: Encapsulated inside a Shadow DOM (`all: initial` + `adoptedStyleSheets`) with zero global CSS injected onto host pages.
 
-## 🛠️ Instalación y recarga
+## 🛠️ Installation & Reloading
 
-Como es una extensión en desarrollo, puedes cargarla manualmente:
+Since this is an unpacked development extension, you can load it manually:
 
-1. Descarga o clona este repositorio.
-2. Abre Google Chrome y ve a `chrome://extensions/`.
-3. Activa el **Modo de desarrollador** (esquina superior derecha).
-4. Haz clic en **Cargar descomprimida** (o en el icono **↻ Actualizar** si ya estaba cargada).
-5. Selecciona la carpeta raíz del proyecto (donde está `manifest.json`).
+1. Download or clone this repository.
+2. Open Google Chrome and navigate to `chrome://extensions/`.
+3. Enable **Developer mode** (top-right corner).
+4. Click **Load unpacked** (or the **↻ Reload** icon if it is already loaded).
+5. Select the root folder of the project (where `manifest.json` is located).
 
-> **Nota sobre páginas internas de Chrome:** Por seguridad del navegador, las barras flotantes (content scripts) no pueden ejecutarse dentro de páginas internas como `chrome://extensions/`, `chrome://newtab` (Nueva Pestaña) o la Chrome Web Store. En esas pestañas puedes hacer clic en el icono de **Sidelines** en la barra de herramientas de Chrome para abrir tus sitios guardados desde el popup.
+> **Note on Chrome internal pages:** For browser security reasons, floating sidebars (content scripts) cannot run on internal Chrome pages such as `chrome://extensions/`, `chrome://newtab` (New Tab), or the Chrome Web Store. On those tabs, click the **Sidelines** icon in the Chrome toolbar to open your saved shortcuts from the popup.
 
-## ⌨️ Atajos de Teclado
+## ⌨️ Keyboard Shortcuts
 
-- `Alt + S`: Abre o cierra la barra lateral rápidamente (se ignora automáticamente mientras escribes en campos de texto).
+- `Alt + S`: Quickly opens or closes the sidebar (automatically ignored while typing in text fields).
 
-## 🚀 Tecnologías utilizadas
+## 🚀 Tech Stack
 
 - JavaScript (Vanilla, Manifest V3 Service Worker)
-- CSS3 (`Shadow DOM`, `CSSStyleSheet` / `adoptedStyleSheets`, Variables, Flexbox, Glassmorphism)
-- Chrome APIs (`storage`, `scripting`, `favicon`, `tabs`)
+- CSS3 (`Shadow DOM`, `CSSStyleSheet` / `adoptedStyleSheets`, CSS Variables, Flexbox, Glassmorphism)
+- Chrome APIs (`storage`, `scripting`, `favicon`, `tabs`, `i18n`)
 - HTML Drag and Drop API
 
 ---
-Creado para una navegación más limpia.
+Built for cleaner browsing.
