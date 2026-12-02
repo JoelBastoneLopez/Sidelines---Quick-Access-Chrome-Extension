@@ -1,0 +1,109 @@
+{
+  "extName": {
+    "message": "Sidelines - Symbol-Seitenleiste"
+  },
+  "extDescription": {
+    "message": "Eine einklappbare Seitenleiste für den schnellen Zugriff auf Ihre Lieblingswebsites über Symbole."
+  },
+  "actionTitle": {
+    "message": "Sidelines"
+  },
+  "errInvalidTab": {
+    "message": "Ungültiger Tab."
+  },
+  "errRestrictedPage": {
+    "message": "Chrome blockiert schwebende Leisten auf dieser Seite."
+  },
+  "errInjectFailed": {
+    "message": "Sidelines konnte in diesem Tab nicht geladen werden."
+  },
+  "errToggleFailed": {
+    "message": "Seitenleiste konnte nicht umgeschaltet werden."
+  },
+  "handleTitle": {
+    "message": "Sidelines öffnen (Alt + S)"
+  },
+  "handleAriaLabel": {
+    "message": "Sidelines-Seitenleiste öffnen"
+  },
+  "addCurrentPage": {
+    "message": "Diese Seite hinzufügen"
+  },
+  "deleteItemAria": {
+    "message": "$TITLE$ entfernen",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastAdded": {
+    "message": "Zu Sidelines hinzugefügt"
+  },
+  "toastDuplicate": {
+    "message": "Diese Seite ist bereits gespeichert"
+  },
+  "toastLimitReached": {
+    "message": "Limit von $MAX$ Verknüpfungen erreicht",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastUnsupportedUrl": {
+    "message": "Nicht unterstützte URL"
+  },
+  "toastInvalidUrl": {
+    "message": "Ungültige URL"
+  },
+  "shortcutTooltip": {
+    "message": "Tastenkürzel zum Öffnen oder Schließen der Seitenleiste"
+  },
+  "quickActionsAria": {
+    "message": "Schnellaktionen"
+  },
+  "btnToggleSidebar": {
+    "message": "Leiste ein/ausblenden"
+  },
+  "btnSaveCurrent": {
+    "message": "+ Aktuelle speichern"
+  },
+  "emptyTitle": {
+    "message": "Keine Verknüpfungen gespeichert"
+  },
+  "emptyDesc": {
+    "message": "Besuchen Sie eine Website und klicken Sie auf + Aktuelle speichern oder öffnen Sie die Seitenleiste mit Alt + S."
+  },
+  "countOne": {
+    "message": "1 Verknüpfung"
+  },
+  "countMany": {
+    "message": "$COUNT$ Verknüpfungen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeRestricted": {
+    "message": "Chrome erlaubt auf dieser internen Seite keine schwebende Leiste, Sie können Ihre Verknüpfungen aber hier öffnen."
+  },
+  "statusSaved": {
+    "message": "Seite in Sidelines gespeichert."
+  },
+  "statusDuplicate": {
+    "message": "Diese Seite ist bereits gespeichert."
+  },
+  "statusLimitReached": {
+    "message": "Limit von $MAX$ Verknüpfungen erreicht.",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusToggleError": {
+    "message": "Die Leiste konnte in diesem Tab nicht aktiviert werden."
+  }
+}

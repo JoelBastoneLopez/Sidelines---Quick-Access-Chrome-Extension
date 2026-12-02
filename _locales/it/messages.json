@@ -1,0 +1,109 @@
+{
+  "extName": {
+    "message": "Sidelines - Barra Laterale di Icone"
+  },
+  "extDescription": {
+    "message": "Una barra laterale a scomparsa per accedere rapidamente ai tuoi siti preferiti tramite icone."
+  },
+  "actionTitle": {
+    "message": "Sidelines"
+  },
+  "errInvalidTab": {
+    "message": "Scheda non valida."
+  },
+  "errRestrictedPage": {
+    "message": "Chrome limita le barre mobili su questa pagina."
+  },
+  "errInjectFailed": {
+    "message": "Impossibile inserire Sidelines in questa scheda."
+  },
+  "errToggleFailed": {
+    "message": "Errore nell'attivazione della barra."
+  },
+  "handleTitle": {
+    "message": "Apri Sidelines (Alt + S)"
+  },
+  "handleAriaLabel": {
+    "message": "Apri barra laterale Sidelines"
+  },
+  "addCurrentPage": {
+    "message": "Aggiungi questa pagina"
+  },
+  "deleteItemAria": {
+    "message": "Rimuovi $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastAdded": {
+    "message": "Aggiunto a Sidelines"
+  },
+  "toastDuplicate": {
+    "message": "Questa pagina è già salvata"
+  },
+  "toastLimitReached": {
+    "message": "Limite di $MAX$ scorciatoie raggiunto",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastUnsupportedUrl": {
+    "message": "URL non supportato"
+  },
+  "toastInvalidUrl": {
+    "message": "URL non valido"
+  },
+  "shortcutTooltip": {
+    "message": "Scorciatoia per aprire o chiudere la barra laterale"
+  },
+  "quickActionsAria": {
+    "message": "Azioni rapide"
+  },
+  "btnToggleSidebar": {
+    "message": "Mostra / Nascondi barra"
+  },
+  "btnSaveCurrent": {
+    "message": "+ Salva corrente"
+  },
+  "emptyTitle": {
+    "message": "Nessuna scorciatoia salvata"
+  },
+  "emptyDesc": {
+    "message": "Visita qualsiasi sito web e fai clic su + Salva corrente oppure apri la barra laterale con Alt + S."
+  },
+  "countOne": {
+    "message": "1 scorciatoia"
+  },
+  "countMany": {
+    "message": "$COUNT$ scorciatoie",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeRestricted": {
+    "message": "Chrome non consente barre mobili in questa pagina interna, ma puoi aprire le tue scorciatoie da qui."
+  },
+  "statusSaved": {
+    "message": "Pagina salvata in Sidelines."
+  },
+  "statusDuplicate": {
+    "message": "Questa pagina è già salvata."
+  },
+  "statusLimitReached": {
+    "message": "Limite di $MAX$ scorciatoie raggiunto.",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusToggleError": {
+    "message": "Impossibile attivare la barra in questa scheda."
+  }
+}

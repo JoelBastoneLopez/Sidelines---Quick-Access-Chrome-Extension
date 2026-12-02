@@ -1,0 +1,109 @@
+{
+  "extName": {
+    "message": "Sidelines - Quick Access Icon Sidebar"
+  },
+  "extDescription": {
+    "message": "A collapsible sidebar for quick access to your favorite websites via icons."
+  },
+  "actionTitle": {
+    "message": "Sidelines"
+  },
+  "errInvalidTab": {
+    "message": "Invalid tab."
+  },
+  "errRestrictedPage": {
+    "message": "Chrome restricts floating sidebars on this page."
+  },
+  "errInjectFailed": {
+    "message": "Could not inject Sidelines into this tab."
+  },
+  "errToggleFailed": {
+    "message": "Could not toggle the sidebar."
+  },
+  "handleTitle": {
+    "message": "Open Sidelines (Alt + S)"
+  },
+  "handleAriaLabel": {
+    "message": "Open Sidelines sidebar"
+  },
+  "addCurrentPage": {
+    "message": "Add this page"
+  },
+  "deleteItemAria": {
+    "message": "Remove $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastAdded": {
+    "message": "Added to Sidelines"
+  },
+  "toastDuplicate": {
+    "message": "This page is already saved"
+  },
+  "toastLimitReached": {
+    "message": "Limit of $MAX$ shortcuts reached",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastUnsupportedUrl": {
+    "message": "Unsupported URL"
+  },
+  "toastInvalidUrl": {
+    "message": "Invalid URL"
+  },
+  "shortcutTooltip": {
+    "message": "Shortcut to open or close the sidebar"
+  },
+  "quickActionsAria": {
+    "message": "Quick actions"
+  },
+  "btnToggleSidebar": {
+    "message": "Open / Hide sidebar"
+  },
+  "btnSaveCurrent": {
+    "message": "+ Save current"
+  },
+  "emptyTitle": {
+    "message": "No saved shortcuts"
+  },
+  "emptyDesc": {
+    "message": "Visit any website and click + Save current or open the sidebar with Alt + S."
+  },
+  "countOne": {
+    "message": "1 shortcut"
+  },
+  "countMany": {
+    "message": "$COUNT$ shortcuts",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeRestricted": {
+    "message": "Chrome does not allow floating sidebars on this internal page, but you can open your shortcuts from here."
+  },
+  "statusSaved": {
+    "message": "Page saved to Sidelines."
+  },
+  "statusDuplicate": {
+    "message": "This page is already saved."
+  },
+  "statusLimitReached": {
+    "message": "Limit of $MAX$ shortcuts reached.",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusToggleError": {
+    "message": "Could not activate the sidebar on this tab."
+  }
+}

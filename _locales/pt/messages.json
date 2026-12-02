@@ -1,0 +1,109 @@
+{
+  "extName": {
+    "message": "Sidelines - Barra Lateral de Ícones"
+  },
+  "extDescription": {
+    "message": "Uma barra lateral retrátil para acessar rapidamente seus sites favoritos por meio de ícones."
+  },
+  "actionTitle": {
+    "message": "Sidelines"
+  },
+  "errInvalidTab": {
+    "message": "Aba inválida."
+  },
+  "errRestrictedPage": {
+    "message": "O Chrome restringe barras flutuantes nesta página."
+  },
+  "errInjectFailed": {
+    "message": "Não foi possível injetar o Sidelines nesta aba."
+  },
+  "errToggleFailed": {
+    "message": "Erro ao alternar a barra lateral."
+  },
+  "handleTitle": {
+    "message": "Abrir Sidelines (Alt + S)"
+  },
+  "handleAriaLabel": {
+    "message": "Abrir barra lateral Sidelines"
+  },
+  "addCurrentPage": {
+    "message": "Adicionar esta página"
+  },
+  "deleteItemAria": {
+    "message": "Remover $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastAdded": {
+    "message": "Adicionado ao Sidelines"
+  },
+  "toastDuplicate": {
+    "message": "Esta página já está salva"
+  },
+  "toastLimitReached": {
+    "message": "Limite de $MAX$ atalhos atingido",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastUnsupportedUrl": {
+    "message": "URL não compatível"
+  },
+  "toastInvalidUrl": {
+    "message": "URL inválida"
+  },
+  "shortcutTooltip": {
+    "message": "Atalho para abrir ou fechar a barra lateral"
+  },
+  "quickActionsAria": {
+    "message": "Ações rápidas"
+  },
+  "btnToggleSidebar": {
+    "message": "Abrir / Ocultar barra"
+  },
+  "btnSaveCurrent": {
+    "message": "+ Salvar atual"
+  },
+  "emptyTitle": {
+    "message": "Nenhum atalho salvo"
+  },
+  "emptyDesc": {
+    "message": "Visite qualquer site e clique em + Salvar atual ou abra a barra lateral com Alt + S."
+  },
+  "countOne": {
+    "message": "1 atalho"
+  },
+  "countMany": {
+    "message": "$COUNT$ atalhos",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeRestricted": {
+    "message": "O Chrome não permite barras flutuantes nesta página interna, mas você pode abrir seus atalhos por aqui."
+  },
+  "statusSaved": {
+    "message": "Página salva no Sidelines."
+  },
+  "statusDuplicate": {
+    "message": "Esta página já está salva."
+  },
+  "statusLimitReached": {
+    "message": "Limite de $MAX$ atalhos atingido.",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusToggleError": {
+    "message": "Não foi possível ativar a barra nesta aba."
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "extName": {
+    "message": "Sidelines - Barre latérale d'icônes"
+  },
+  "extDescription": {
+    "message": "Une barre latérale rétractable pour accéder rapidement à vos sites favoris grâce à leurs icônes."
+  },
+  "actionTitle": {
+    "message": "Sidelines"
+  },
+  "errInvalidTab": {
+    "message": "Onglet invalide."
+  },
+  "errRestrictedPage": {
+    "message": "Chrome restreint les barres flottantes sur cette page."
+  },
+  "errInjectFailed": {
+    "message": "Impossible d'injecter Sidelines dans cet onglet."
+  },
+  "errToggleFailed": {
+    "message": "Impossible d'afficher ou de masquer la barre."
+  },
+  "handleTitle": {
+    "message": "Ouvrir Sidelines (Alt + S)"
+  },
+  "handleAriaLabel": {
+    "message": "Ouvrir la barre latérale Sidelines"
+  },
+  "addCurrentPage": {
+    "message": "Ajouter cette page"
+  },
+  "deleteItemAria": {
+    "message": "Supprimer $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastAdded": {
+    "message": "Ajouté à Sidelines"
+  },
+  "toastDuplicate": {
+    "message": "Cette page est déjà enregistrée"
+  },
+  "toastLimitReached": {
+    "message": "Limite de $MAX$ raccourcis atteinte",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastUnsupportedUrl": {
+    "message": "URL non prise en charge"
+  },
+  "toastInvalidUrl": {
+    "message": "URL invalide"
+  },
+  "shortcutTooltip": {
+    "message": "Raccourci pour ouvrir ou fermer la barre latérale"
+  },
+  "quickActionsAria": {
+    "message": "Actions rapides"
+  },
+  "btnToggleSidebar": {
+    "message": "Afficher / Masquer"
+  },
+  "btnSaveCurrent": {
+    "message": "+ Enregistrer"
+  },
+  "emptyTitle": {
+    "message": "Aucun raccourci enregistré"
+  },
+  "emptyDesc": {
+    "message": "Visitez un site web et cliquez sur + Enregistrer ou ouvrez la barre latérale avec Alt + S."
+  },
+  "countOne": {
+    "message": "1 raccourci"
+  },
+  "countMany": {
+    "message": "$COUNT$ raccourcis",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeRestricted": {
+    "message": "Chrome n'autorise pas les barres flottantes sur cette page interne, mais vous pouvez ouvrir vos raccourcis depuis ici."
+  },
+  "statusSaved": {
+    "message": "Page enregistrée dans Sidelines."
+  },
+  "statusDuplicate": {
+    "message": "Cette page est déjà enregistrée."
+  },
+  "statusLimitReached": {
+    "message": "Limite de $MAX$ raccourcis atteinte.",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusToggleError": {
+    "message": "Impossible d'activer la barre dans cet onglet."
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "extName": {
+    "message": "Sidelines - Barra Lateral de Iconos"
+  },
+  "extDescription": {
+    "message": "Una barra lateral retráctil para acceder rápidamente a tus sitios favoritos mediante iconos."
+  },
+  "actionTitle": {
+    "message": "Sidelines"
+  },
+  "errInvalidTab": {
+    "message": "Pestaña no válida."
+  },
+  "errRestrictedPage": {
+    "message": "Chrome restringe las barras flotantes en esta página."
+  },
+  "errInjectFailed": {
+    "message": "No se pudo inyectar Sidelines en esta pestaña."
+  },
+  "errToggleFailed": {
+    "message": "Error al alternar la barra."
+  },
+  "handleTitle": {
+    "message": "Abrir Sidelines (Alt + S)"
+  },
+  "handleAriaLabel": {
+    "message": "Abrir barra lateral Sidelines"
+  },
+  "addCurrentPage": {
+    "message": "Añadir esta página"
+  },
+  "deleteItemAria": {
+    "message": "Eliminar $TITLE$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastAdded": {
+    "message": "Añadido a Sidelines"
+  },
+  "toastDuplicate": {
+    "message": "Esta página ya está guardada"
+  },
+  "toastLimitReached": {
+    "message": "Límite de $MAX$ accesos alcanzado",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "toastUnsupportedUrl": {
+    "message": "URL no compatible"
+  },
+  "toastInvalidUrl": {
+    "message": "URL inválida"
+  },
+  "shortcutTooltip": {
+    "message": "Atajo para abrir o cerrar la barra lateral"
+  },
+  "quickActionsAria": {
+    "message": "Acciones rápidas"
+  },
+  "btnToggleSidebar": {
+    "message": "Abrir / Ocultar barra"
+  },
+  "btnSaveCurrent": {
+    "message": "+ Guardar actual"
+  },
+  "emptyTitle": {
+    "message": "Sin accesos guardados"
+  },
+  "emptyDesc": {
+    "message": "Visita cualquier sitio web y pulsa + Guardar actual o abre la barra lateral con Alt + S."
+  },
+  "countOne": {
+    "message": "1 acceso"
+  },
+  "countMany": {
+    "message": "$COUNT$ accesos",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeRestricted": {
+    "message": "Chrome no permite barras flotantes en esta página interna, pero puedes abrir tus accesos desde aquí."
+  },
+  "statusSaved": {
+    "message": "Página guardada en Sidelines."
+  },
+  "statusDuplicate": {
+    "message": "Esta página ya está guardada."
+  },
+  "statusLimitReached": {
+    "message": "Límite de $MAX$ accesos alcanzado.",
+    "placeholders": {
+      "max": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusToggleError": {
+    "message": "No se pudo activar la barra en esta pestaña."
+  }
+}

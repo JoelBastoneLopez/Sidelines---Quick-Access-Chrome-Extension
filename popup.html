@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sidelines</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-shell">
+    <header class="popup-header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="" class="brand-icon">
+        <div>
+          <h1 class="brand-title">Sidelines</h1>
+          <span id="links-count" class="brand-sub"></span>
+        </div>
+      </div>
+      <kbd
+        class="shortcut-pill"
+        title="Shortcut to open or close the sidebar"
+        data-i18n-title="shortcutTooltip"
+      >Alt + S</kbd>
+    </header>
+
+    <section class="action-bar" aria-label="Quick actions" data-i18n-aria-label="quickActionsAria">
+      <button
+        id="btn-toggle-sidebar"
+        type="button"
+        class="btn btn-secondary"
+        data-i18n="btnToggleSidebar"
+      >
+        Open / Hide sidebar
+      </button>
+      <button
+        id="btn-save-current"
+        type="button"
+        class="btn btn-primary"
+        data-i18n="btnSaveCurrent"
+      >
+        + Save current
+      </button>
+    </section>
+
+    <div id="status-banner" class="status-banner hidden" role="status"></div>
+
+    <main class="links-section">
+      <ul id="links-list" class="links-list"></ul>
+      <div id="empty-state" class="empty-state hidden">
+        <p class="empty-title" data-i18n="emptyTitle">No saved shortcuts</p>
+        <p class="empty-desc" data-i18n="emptyDesc">
+          Visit any website and click + Save current or open the sidebar with Alt + S.
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
