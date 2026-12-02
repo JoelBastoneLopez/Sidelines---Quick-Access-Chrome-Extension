@@ -5,6 +5,12 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Version](https://img.shields.io/badge/version-1.2.0-blue)
 
+## 📸 Preview
+
+| Right-Edge Handle | Expanded Sidebar | Toolbar Popup |
+| :---: | :---: | :---: |
+| ![Sidelines Handle Button](assets/sidebar-handle.png) | ![Sidelines Expanded Sidebar](assets/sidebar-open.png) | ![Sidelines Toolbar Popup](assets/popup.png) |
+
 ## ✨ Features
 
 - 🧩 **Glassmorphism Design**: Translucent dark UI with backdrop blur and an emerald accent.
